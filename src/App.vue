@@ -81,7 +81,7 @@ const projects = [
       '/dcbattery5.png',
       '/dcbattery6.png'
     ]
-  }
+  },
 
   {
     id: 4,
