@@ -436,11 +436,11 @@ const projects = [
         </div>
 
         <h3 class="font-bold text-xl">
-          Analisis Program
+          Software Development 
         </h3>
 
         <p class="text-gray-600 mt-3">
-          Sertifikat Kompetensi BNSP
+          Sertifikat Kompetensi Analisis Program BNSP
         </p>
       </a>
 
