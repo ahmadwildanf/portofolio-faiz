@@ -82,6 +82,28 @@ const projects = [
       '/dcbattery6.png'
     ]
   }
+
+  {
+    id: 4,
+    name: 'Website Inventori Gudang',
+    description: 'Membuat Website Inventori Gudang',
+    tech: 'Laravel, Vue.js, MySQL,',
+    images: [
+      '/gudangdashboard.png',
+      '/gudangstokbarang.png',
+      '/gudangbarangmasuk.png',
+      '/gudangbarangkeluar.png',
+      '/gudangpeminjamanbarang.png',
+      '/gudangpendingorder.png',
+      '/gudanglaporankeuangan.png',
+      '/gudangkeuanganharian.png',
+      '/gudangpinjamankaryawan.png',
+      '/gudanghutangpiutang.png',
+      '/gudangpayroll.png',
+      '/gudangabsensikaryawan.png',
+    ]
+  }
+  
 ]
 </script>
 
